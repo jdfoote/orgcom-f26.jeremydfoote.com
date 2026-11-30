@@ -37,9 +37,14 @@ He took too many days off!
 - **Prejudice** - negative *attitudes* toward someone based on their group identity
 - **Discrimination** - negative *behavior* toward someone based on their group identity
 - **Microaggressions** - small, often unintentional slights that add up over time
-- **Thinking Under the Influence** - automatic processes that can leaad to biased decisions
+- **Thinking Under the Influence** - automatic processes that can lead to biased decisions
 
 - Think of a time when you felt like you were treated differently because of your identity. Was it prejudice, discrimination, or a microaggression? How did it make you feel? How did you respond?
+
+## Glass ceilings
+
+![](./images/ceos.png){.r-stretch fig-align="center"}
+
 
 ## Barriers to advancement
 
@@ -76,6 +81,24 @@ He took too many days off!
 - Moral case
     - People should be treated well, regardless of whether it benefits the organization
 
+## Reading Review Questions
+
+- How can organizations create a diverse, equitable, and inclusive workplace without allowing employees' demographic characteristics to overshadow their individual abilities, accomplishments, and perspectives?
+- Is it more harmful for an organization to treat DEI like a checklist, or to not do it at all?
+- How can organizations measure whether their DEI initiatives are actually improving employees' experiences and creating a more inclusive workplace?
+
+## Reading Review Questions
+
+- Why is it that when a major event happens, people talk about discrimination and then forget about it?
+- Think about an organization, club, or workplace you've been a part of.  What's one unwritten rule or informal tradition that might accidentally make new hires or people from different backgrounds feel like outsiders, and how could the group communicate differently to fix it?
+- How can workplaces be systematically changed to better support mothers during the off-ramp and on-ramp stages of their careers?
+- Can an organization truly become multicultural when they expect different backgrounds to accept workplace norms?
+
+## Reading Review Questions
+
+- How can employees from nonmarginalized groups help create an inclusive workplace where everyone feels welcome and valued without making marginalized coworkers feel singled out?
+- What are the benefits of mentorship? What have you gained from having mentors?
+- What are some ways organizations can tell whether their DEI efforts are actually improving the experiences of their members or employees, rather than just fulfilling a requirement (tokenism)
 
 ## Case Study: Halvorsen Logistics {.smaller}
 
@@ -109,22 +132,3 @@ Anjali Raman, a senior operations manager and the only woman of color in managem
 "I was asked to sit on every hiring panel, speak at every recruiting event, and be in every photo. That's a lot of extra work that never showed up in my performance review. Meanwhile, the real decisions get made on the Thursday golf outing, and I've never been invited. When the regional director job opened up, I heard about it after it was filled."
 
 - With a partner: Which barriers do you see? What's **one** change that would have kept Anjali?
-
-## Reading Review Questions
-
-- How can organizations create a diverse, equitable, and inclusive workplace without allowing employees' demographic characteristics to overshadow their individual abilities, accomplishments, and perspectives?
-- Is it more harmful for an organization to treat DEI like a checklist, or to not do it at all?
-- How can organizations measure whether their DEI initiatives are actually improving employees' experiences and creating a more inclusive workplace?
-
-## Reading Review Questions
-
-- Why is it that when a major event happens, people talk about discrimination and then forget about it?
-- Think about an organization, club, or workplace you've been a part of.  What's one unwritten rule or informal tradition that might accidentally make new hires or people from different backgrounds feel like outsiders, and how could the group communicate differently to fix it?
-- How can workplaces be systematically changed to better support mothers during the off-ramp and on-ramp stages of their careers?
-- Can an organization truly become multicultural when they expect different backgrounds to accept workplace norms?
-
-## Reading Review Questions
-
-- How can employees from nonmarginalized groups help create an inclusive workplace where everyone feels welcome and valued without making marginalized coworkers feel singled out?
-- What are the benefits of mentorship? What have you gained from having mentors?
-- What are some ways organizations can tell whether their DEI efforts are actually improving the experiences of their members or employees, rather than just fulfilling a requirement (tokenism)

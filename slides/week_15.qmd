@@ -5,43 +5,117 @@ date: "2026-12-01"
 
 ## Today's Dad Joke
 
-My workplace implemented AI to boost efficiency.
+Within minutes, the detective knew exactly what the murder weapon was.
 
-<span class="fragment">Now I'm efficiently anxious about the future.</span>
+<span class='fragment'>
+It was a brief case.
+</span>
 
 ## Housekeeping
 
-> - Exam 2 is Thursday Dec 3 — covers Chs. 7–14
-> - Final Paper due Monday Dec 7
-> - Final presentations start Tuesday Dec 8
+- Exam 2 is Thursday Dec 3 — covers Chs. 7–14
+- Final Paper due Monday Dec 7
+- Final presentations Tue Dec 8 and Thu Dec 10
+- Final Self-Assessment Reflection due Friday Dec 11
 
-## Today
+## Class Questions
 
-> - Discussion driven by your reading reviews
-> - We'll close the loop on the semester by asking: do the theories hold up?
+- What do you want to talk about today?
 
-## What Has Technology Changed?
+## Technology has "affordances" 
 
-> - Remote and hybrid work — what happens to socialization, culture, informal communication?
-> - Social media — how does it change the boundary between inside and outside an organization?
-> - AI and automation — which jobs change, which disappear, and what does that do to the worker's role?
-> - Surveillance technology — Theory X with better tools?
+- **Affordances** - what a technology makes possible or easy
+    - **Visibility** - others can see what you're doing
+    - **Persistence** - messages stick around
+    - **Editability** - you can craft and revise before sending
+    - **Association** - connections between people and content are visible
 
-## What Hasn't Changed?
+- Pick an app your team or club uses (Slack, GroupMe, Discord...). Which affordances change how people communicate there?
 
-> - People still need to belong, to be recognized, to have voice
-> - Power still operates through communication
-> - Organizations still have cultures, norms, and conflicts
-> - Which of the theories we've studied do you think is *most* robust to technological change?
+## Choosing a channel
 
-## The Gig Economy and Organizing Without Organizations
+- **Media richness** - channels differ in how much information they carry (cues, feedback, personal focus)
+    - Rich media (face-to-face, video) for ambiguous messages; lean media (email, text) for routine ones
+- **Social information processing** - we pick and use channels based on what coworkers and supervisors use and expect
+- **Sociomateriality** - technology and social context shape each other; affordances are not fixed
 
-> - What happens to classical, HR, and systems theory when workers don't have a single employer?
-> - What does "organizational communication" even mean for someone who is their own employer?
-> - Are platforms like Uber, Fiverr, or TaskRabbit organizations — and if so, what kind?
+- Think of a message you'd *never* send by text. Why? Has that changed in the last five years?
+
+
+## Remote and hybrid work
+
+- More flexibility and autonomy; less commuting
+- But: weaker informal communication, harder socialization, blurred work-life boundaries
+- **Always on** - the expectation of constant availability
+- Remote work vs. telework vs. flextime vs. virtual teams vs. virtual organizations
+- **Paradoxes of technology** - e.g., more efficiency *and* more interruptions; more flexibility *and* more control. These affect everyone, not just remote workers
+
+- What would be hardest about being socialized into a new job that's fully remote? What could an organization do about it?
+
+## Surveillance and AI
+
+- **Electronic monitoring** - keystrokes, location, productivity scores
+    - Theory X with better tools?
+- **AI and automation** - changing all kinds of work, changing the nature of many jobs
+
+
+## AI at work
+
+- **Augmentation vs. automation** - AI as a tool that helps workers vs. a replacement for them
+    - Often it automates *tasks* within jobs rather than whole jobs
+- **Algorithmic management** - software assigns work, sets pay, evaluates, and even fires (Uber, Amazon warehouses)
+- **Socialization** - if AI does entry-level tasks, how do newcomers learn the ropes?
+- **Power** - who gains control from AI, and who loses it? Who gets a voice in how it's used?
+
+- How has AI changed organizations that you are a part of?
+- How has AI changed your expectations for what your work will be like after graduation?
+
+## Globalization
+
+- **Globalization** - organizations communicate across cultures, time zones, and legal systems
+    - Drivers: communication and transportation technology, laissez-faire capitalism and free trade
+    - Domestic vs. multicultural vs. multinational vs. international vs. global organizations
+- **Convergence** - cultures become more alike vs. **divergence** - local cultures stay distinct
+- **Glocalization** - global brand and practices, adapted to local tastes
+
+- What's an example of glocalization you've seen? Is it convergence, divergence, or both?
+
+## A changing landscape
+
+- **Gig economy and precarious work** - many workers don't have a single employer, or any employer
+    - Most **contingent workers** (temps, contractors, part-timers) are contingent *involuntarily*, not by choice
+- **Service economy** - more jobs in service industries, fewer in manufacturing
+- **Corporate social responsibility** - pressure to answer to communities, not just shareholders
+
+- Are platforms like Uber or DoorDash organizations? If so, who are their members?
+
+## Does the course still hold up?
+
+- **Classical** and **HR** theories assume a stable employer and a clear hierarchy
+- **Systems** theory - boundaries between inside and outside get blurrier
+- **Culture** - can you have a strong culture with a distributed or gig workforce?
+- **Critical** theory - who gains and who loses power from new technologies?
+
+- Which theory from this semester do you think best explains where organizations are headed?
+
+## Reading Review Questions
+
+- The book says that technology and social factors both shape how we use tools. What is one new technology at your job that works well for some people but not others?
+- As organizations increasingly adopt AI tools to summarize meetings, track engagement, and evaluate performance, where should leaders draw the line between using technology to improve efficiency and crossing into digital surveillance?
+- How can organizations prevent information overload without limiting communication?
+
+## Reading Review Questions
+
+- How do organizations decide the right balance between remote and in person work?
+- Do you think technology has made the workplace better or worse for employees overall? Are the benefits of increased flexibility, communication, and efficiency worth the challenges of burnout, less personal interaction, and job insecurity?
+-  Which types of decisions would benefit from anonymous communication? Which would be hindered?
 
 ## Looking Back
 
-> - What concept from this course surprised you the most?
-> - What will you actually remember in five years?
-> - What will you look for differently when you join an organization after graduation?
+- What concept from this course surprised you the most?
+- What will you actually remember in five years?
+- What will you look for differently when you join an organization after graduation?
+
+## Thursday
+
+- **Exam 2** — Chs. 7–14
